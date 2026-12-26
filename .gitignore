@@ -1,0 +1,7 @@
+# Never commit Kaggle credentials
+kaggle.json
+.kaggle/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+outputs/
